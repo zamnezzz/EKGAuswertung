@@ -107,7 +107,6 @@
     <Compile Include="IModelLocalData.cs" />
     <Compile Include="IViewECG.cs" />
     <Compile Include="ModelCSVWerte.cs" />
-    <Compile Include="ModelLocaldata.cs" />
     <Compile Include="ModelSQL.cs" />
     <Compile Include="ViewEKG.cs">
       <SubType>Form</SubType>
@@ -118,6 +117,7 @@
     <Compile Include="ModelECGDevice.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="XMLModel.cs" />
     <EmbeddedResource Include="ViewEKG.resx">
       <DependentUpon>ViewEKG.cs</DependentUpon>
     </EmbeddedResource>
