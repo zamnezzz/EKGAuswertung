@@ -9,7 +9,7 @@ using static ChartTestFramwork.ModelECGDevice;
 
 namespace ChartTestFramwork
 {
-    internal class ControllerECG : IControllerECG
+    internal class ControllerECG : IControllerECG //
     {
         private IModelECGDevice modelECGDevice;
         private IModelLocalData modelLocalData;
